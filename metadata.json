@@ -1,0 +1,9 @@
+{
+  "name": "MeetScribe AI",
+  "description": "A powerful Google Meet companion that records, transcribes, and summarizes your meetings with visual highlights, action items, and blocker detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
